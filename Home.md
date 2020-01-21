@@ -1,5 +1,5 @@
 # Welcome to the 3DePRINT wiki!
-Un site web qui va permettre de déposer un fichier 3D (.SLT) et de l'imprimer.
+Un site web qui va permettre de déposer un fichier 3D (.STL) et de l'imprimer.
 Le site aura une partie client et une partie gestion du site.
 ## Partie client
 Le client devra créer un compte client pour avoir accès à son espace afin de déposer son fichier et de selectionner la matière et couleur de l'impression proposées. Il devra renseigner au minimum son adresse mail.
