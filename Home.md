@@ -27,5 +27,9 @@ On peut donc rapidement produire des applications webs donnant l'illusion d'une 
 Angular fournit des couches d'abstraction à tous les niveaux. Cela évite par exemple de manipuler directement le DOM.
 Angular permet de mieux séparer les responsabilités avec une approche MVC (Model / View / Controller) et l'injection de dépendances.
 Angular dispose d'un ecosystème très riche et d'une large communauté d'utilisateurs.
-
+Angular fournit tous les outils nécessaires pour faciliter l'implémentation des tests unitaires et de tests e2e.
+Angular impose une approche mieux structurée à base de composants et une façon plus clair d'échanger les données entre les composants.
+Angular encourage une implémentation générique ("framework agnostic") permettant de réutiliser plus facilement du code Angular dans d'autres contextes.
+Angular est un framework très déclaratif qui permet de mieux comprendre le fonctionnement de l'application avant son exécution permettant alors d'optimiser la construction de l'application.
+Au fil des mises à jour d'Angular, nous obtenons donc des applications de plus en plus performantes sans changer le code ou en éliminant les usages dépréciés.
 
