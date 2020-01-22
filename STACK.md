@@ -30,6 +30,6 @@ Les versions actuelle de Java sont plus performants grâce aux compilateurs JIT 
 La taille de la communauté est importante car plus une communauté de langage de programmation est large, plus vous aurez de 
 Java possède une énorme communauté pour le développement Web et le développement Android, ce qui augmente les chances d’obtenir un soutien rapide et pertinant.
 
-##Partie BDD
+## Partie BDD
 Il sera utilisé un SGBDR Sql pour la partie users. En effet, la structure basée sur un schéma prédéfini composé de tables est plus adaptée et plus performante à une gestion CRUD des données.
 Pour la partie gestion des fichiers on utilisera MongoDb, un SGBD NoSql. En effet, une collection d'objet, repésentée par une paire clé, valeur est tout à fait adapté ca type de gestion de données. les données seront juste référencées et stockées et aucune modification ne sera faite sur celle-ci.
