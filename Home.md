@@ -10,5 +10,22 @@ Les demandes reçues seront testées via une api externe pour verifier la validi
 Si nok envoi d'un mail expliquant l'impossibilité d'impression.
 Si ok réalisation du devis et envoi du mail.
 Quand paiement effectuer, imprimer, archiver demande et préparer envoi (facture + BL)
+## Choix de la stack
+### Partie Front : Angular
+Angular est un framework à part entière et fournit donc nativement tout le nécessaire pour produire une application complète avec une configuration standard :
+* Configuration de build et d'optimisation complète.
+* Module d'animations.
+* Module de "routing".
+* Module de formulaires.
+* Debug.
+* Tests unitaires et end-to-end.
+Avec Angular, la majorité des applications ont la même structure de projet et la même "stack" d'outils.
+Les applications Angular sont donc homogènes. Dans la plupart des cas, les problèmes de compatibilité de dépendances sont évités et l'on tombe donc plus rarement sur des "cas particuliers".
+Angular profite de la rigueur et flexibilité du langage TypeScript.
+Angular fournit nativement le nécessaire pour produire des Progressive Web Apps.
+On peut donc rapidement produire des applications webs donnant l'illusion d'une application native tout en restant résilient aux problèmes de connexion.
+Angular fournit des couches d'abstraction à tous les niveaux. Cela évite par exemple de manipuler directement le DOM.
+Angular permet de mieux séparer les responsabilités avec une approche MVC (Model / View / Controller) et l'injection de dépendances.
+Angular dispose d'un ecosystème très riche et d'une large communauté d'utilisateurs.
 
 
