@@ -6,7 +6,8 @@ Angular est un framework à part entière et fournit donc nativement tout le né
 * Module de "routing".
 * Module de formulaires.
 * Debug.
-* Tests unitaires et end-to-end.<br>
+* Tests unitaires et end-to-end.
+<br>
 Avec Angular, la majorité des applications ont la même structure de projet et la même "stack" d'outils.<br>
 Les applications Angular sont donc homogènes. Dans la plupart des cas, les problèmes de compatibilité de dépendances sont évités et l'on tombe donc plus rarement sur des "cas particuliers".<br>
 Angular profite de la rigueur et flexibilité du langage TypeScript.<br>
